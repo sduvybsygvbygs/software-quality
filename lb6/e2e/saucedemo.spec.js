@@ -57,7 +57,7 @@ test('TC-03: Додавання товару до кошика', async ({ page }
     await expect(page.locator('.shopping_cart_badge'))
         .toHaveText('1');
 
-    await page.locator('.shopping_cart_link')
+    await ('.shopping_cart_link')
         .click();
 
     await expect(
